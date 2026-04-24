@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="صفحة الدعم الفني لتطبيق المحاسب ألترا مع وسائل التواصل ونموذج مراسلة سريع."
+    />
+    <title>الدعم الفني | المحاسب ألترا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="assets/img/app_icon_512.png" />
+    <link rel="apple-touch-icon" href="assets/img/app_icon_512.png" />
+    <link rel="alternate" hreflang="ar" href="support.html" />
+    <link rel="alternate" hreflang="en" href="en/support.html" />
+    <link rel="alternate" hreflang="x-default" href="support.html" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html" aria-label="الانتقال إلى الصفحة الرئيسية">
+            <span class="brand-mark brand-mark-image">
+              <img src="assets/img/app_icon_512.png" alt="أيقونة المحاسب ألترا" />
+            </span>
+            <span>
+              <strong>المحاسب ألترا</strong>
+              <small>مركز الدعم وسياسات الاستخدام</small>
+            </span>
+          </a>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-label="فتح القائمة"
+            data-nav-toggle
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" data-nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="terms.html">شروط الاستخدام</a>
+            <a class="active" href="support.html">الدعم الفني</a>
+            <a href="delete-data.html">حذف البيانات</a>
+          </nav>
+          <a class="lang-switcher" href="en/support.html" lang="en" dir="ltr">EN</a>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <section class="page-hero">
+          <div class="container">
+            <span class="eyebrow">مساعدة مباشرة</span>
+            <h1>الدعم الفني</h1>
+            <p>
+              إذا واجهت أي مشكلة في تطبيق المحاسب ألترا يمكنك التواصل معنا عبر البريد
+              أو الواتساب.
+            </p>
+            <div class="page-hero-tags">
+              <span class="page-hero-tag">بريد إلكتروني مباشر</span>
+              <span class="page-hero-tag">واتساب واتصال</span>
+              <span class="page-hero-tag">نموذج سريع</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container support-layout">
+            <article class="card contact-card">
+              <h2>بيانات التواصل</h2>
+              <div class="contact-list">
+                <div>
+                  <span>بريد التطبيق</span>
+                  <a href="mailto:ccntntultra@gmail.com">ccntntultra@gmail.com</a>
+                </div>
+                <div>
+                  <span>بريد المطور</span>
+                  <a href="mailto:hani20047@gmail.com">hani20047@gmail.com</a>
+                </div>
+                <div>
+                  <span>واتساب / اتصال</span>
+                  <a href="tel:777704977">777704977</a>
+                </div>
+                <div>
+                  <span>الدولة</span>
+                  <strong>اليمن</strong>
+                </div>
+                <div>
+                  <span>المطور</span>
+                  <strong>هاني حسن البخيتي</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="card form-card">
+              <h2>نموذج تواصل سريع</h2>
+              <p>
+                املأ البيانات التالية، وعند الضغط على زر الإرسال سيتم فتح تطبيق البريد
+                الإلكتروني لديك مع تعبئة الموضوع والرسالة تلقائياً.
+              </p>
+
+              <form id="supportForm" class="support-form">
+                <label for="name">الاسم</label>
+                <input id="name" name="name" type="text" placeholder="اكتب اسمك" required />
+
+                <label for="email">البريد الإلكتروني</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="example@email.com"
+                  required
+                />
+
+                <label for="issueType">نوع المشكلة</label>
+                <select id="issueType" name="issueType" required>
+                  <option value="">اختر نوع المشكلة</option>
+                  <option value="مشكلة تسجيل الدخول">مشكلة تسجيل الدخول</option>
+                  <option value="مشكلة في النسخ الاحتياطي">مشكلة في النسخ الاحتياطي</option>
+                  <option value="مشكلة في التقارير">مشكلة في التقارير</option>
+                  <option value="مشكلة تقنية عامة">مشكلة تقنية عامة</option>
+                  <option value="اقتراح أو ملاحظة">اقتراح أو ملاحظة</option>
+                </select>
+
+                <label for="message">الرسالة</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  placeholder="اشرح المشكلة أو الاستفسار بشكل واضح"
+                  required
+                ></textarea>
+
+                <button class="button button-primary button-full" type="submit">
+                  إرسال عبر البريد
+                </button>
+              </form>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div>
+            <h3>المحاسب ألترا</h3>
+            <p>تطبيق عربي للمحاسبة وإدارة الحسابات بطريقة حديثة ومنظمة.</p>
+          </div>
+          <div>
+            <h3>بيانات التواصل</h3>
+            <p>المطور: هاني حسن البخيتي</p>
+            <p>بريد التطبيق: <a href="mailto:ccntntultra@gmail.com">ccntntultra@gmail.com</a></p>
+            <p>بريد المطور: <a href="mailto:hani20047@gmail.com">hani20047@gmail.com</a></p>
+            <p>الهاتف / واتساب: <a href="tel:777704977">777704977</a></p>
+            <p>الدولة: اليمن</p>
+          </div>
+          <div>
+            <h3>روابط مهمة</h3>
+            <p><a href="privacy.html">سياسة الخصوصية</a></p>
+            <p><a href="terms.html">شروط الاستخدام</a></p>
+            <p><a href="delete-data.html">طلب حذف البيانات</a></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="container">
+            <p>© 2026 المحاسب ألترا - جميع الحقوق محفوظة</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
